@@ -776,16 +776,7 @@
       setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
     });
 
-    /* Contact form opens the visitor's email app (mailto) */
-    document.getElementById('contactForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var name = document.getElementById('name').value.trim();
-      var email = document.getElementById('email').value.trim();
-      var message = document.getElementById('message').value.trim();
-      var subject = encodeURIComponent('Portfolio message from ' + name);
-      var body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
-      window.location.href = 'mailto:mudassir@example.dev?subject=' + subject + '&body=' + body;
-    });
+
   </script>
 </body>
 
